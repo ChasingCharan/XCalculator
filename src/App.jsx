@@ -20,6 +20,12 @@ const App = () => {
       return;
     }
     if (button === "=") {
+
+      if (expression.trim() === "") {
+        setResult("Error");
+        return;
+      }
+
       try {
         const evalResult = eval(expression);
         setResult(evalResult);
